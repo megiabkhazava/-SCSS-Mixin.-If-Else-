@@ -1,0 +1,53 @@
+.button-primary {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: blue;
+  color: white;
+}
+
+.button-success {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: green;
+  color: white;
+}
+
+.button-danger {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: red;
+  color: white;
+}
+
+.button-warning {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: yellow;
+  color: black;
+}
+
+.button-info {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: lightblue;
+  color: black;
+}
+
+.button-default {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: gray;
+  color: white;
+}/*# sourceMappingURL=style.css.map */
